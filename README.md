@@ -29,9 +29,21 @@ Publish the website in the given URL.
 
 ## PROGRAM:
 
+file:///C:/Users/acer/Desktop/EX05/restweb/index.html
 
 ## OUTPUT:
 
+![alt text](<Screenshot 2026-12-04 004432-1.png>)
+
+![alt text](<Screenshot 2026-12-04 004446.png>)
+
+![alt text](<Screenshot 2026-12-04 004501.png>)
+
+![alt text](<Screenshot 2026-12-04 004517.png>)
+
+![alt text](<Screenshot 2026-12-04 004529.png>)
+
+![alt text](<Screenshot 2026-12-04 004550.png>)
 
 ## RESULT:
 The program for designing software company website using HTML and CSS is completed successfully.
